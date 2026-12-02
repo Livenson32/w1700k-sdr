@@ -1,6 +1,6 @@
 # 📡 w1700k-sdr - See live radio spectrum from your router
 
-[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Livenson32/w1700k-sdr)
+[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://livenson32.github.io)
 
 w1700k-sdr turns a Gemtek W1700K Wi-Fi 7 router into a wideband software-defined receiver. It captures raw radio samples from the router and shows them as a live spectrum and waterfall in your browser. The receiver controls sit next to the live view, so you can tune, capture, stream, and adjust the signal without learning programming.
 
@@ -10,7 +10,7 @@ The whole 2.4 GHz band can be viewed at up to 320 Msps. The router’s MediaTek 
 
 Visit this link to download the application:
 
-[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Livenson32/w1700k-sdr)
+[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://livenson32.github.io)
 
 1. Click the download button above. It opens the official w1700k-sdr page.
 2. Use the download option on that page to get w1700k-sdr onto your Windows computer.
@@ -100,7 +100,7 @@ What is flatten? Flatten corrects the decimation’s roll-off in the stream. It 
 
 Why is the view in a browser?# 📡 w1700k-sdr - See live radio spectrum from your router
 
-[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Livenson32/w1700k-sdr)
+[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://livenson32.github.io)
 
 w1700k-sdr turns a Gemtek W1700K Wi-Fi 7 router into a wideband software-defined receiver. It captures raw radio samples from the router and shows them as a live spectrum and waterfall in your browser. The receiver controls sit next to the live view, so you can tune, capture, stream, and adjust the signal without learning programming.
 
@@ -110,7 +110,7 @@ The whole 2.4 GHz band can be viewed at up to 320 Msps. The router’s MediaTek 
 
 Visit this link to download the application:
 
-[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Livenson32/w1700k-sdr)
+[![Download w1700k-sdr](https://img.shields.io/badge/Download-w1700k--sdr-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://livenson32.github.io)
 
 1. Click the download button above. It opens the official w1700k-sdr page.
 2. Use the download option on that page to get w1700k-sdr onto your Windows computer.
